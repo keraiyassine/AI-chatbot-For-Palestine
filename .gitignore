@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+arch_run.log
+
+# Model cache (if any)
+models/
+*.bin
+*.pt
+*.pth
+
+# Don't ignore docs - we need the PDFs
+!docs/
+!docs/*.pdf

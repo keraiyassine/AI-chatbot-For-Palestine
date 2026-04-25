@@ -13,9 +13,6 @@ huggingface-cli login
 # 3. Initialize and push
 cd c:\Users\Noufel\Documents\GitHub\AI-powered-chatbot-For-Palestine
 
-# Rename README for HF
-mv README_SPACE.md README.md
-
 # Push to HF
 huggingface-cli repo create ai-palestine-smart-library --type space --sdk gradio
 
@@ -50,17 +47,18 @@ git push -u origin main
 In Space Settings → Secrets:
 
 ```
-AIGRID_API_KEY_PRIMARY=sk-45q-JbHkwO1DHalLLZcVjw
-AIGRID_API_KEY_SECONDARY=sk-kqO2K8ds3Ef0bXh1nkANAg
+AIGRID_API_KEY_PRIMARY=...
+AIGRID_API_KEY_SECONDARY=...
 MODEL_PRIMARY=Qwen3-30B-A3B-Thinking
 MODEL_SECONDARY=gpt-oss-120b
 AIGRID_BASE_URL=http://app.ai-grid.io:4000/v1
-HF_TOKEN=hf_your_token_here
+HF_TOKEN=...
 ```
 
 ## Verify Deployment
 
 After reboot, check:
+
 1. ✅ App loads without errors
 2. ✅ "Loaded X documents" in logs
 3. ✅ Ask: "What is the capital of France?" → Should say "Not found"
@@ -68,12 +66,12 @@ After reboot, check:
 
 ## Troubleshooting
 
-| Issue | Solution |
-|-------|----------|
-| "No module named X" | Add to `requirements.txt` |
-| "API key invalid" | Check secrets in Space settings |
-| "No documents found" | Verify `docs/` folder uploaded |
-| Out of memory | Use CPU Basic (free) is fine |
+| Issue                | Solution                        |
+| -------------------- | ------------------------------- |
+| "No module named X"  | Add to `requirements.txt`       |
+| "API key invalid"    | Check secrets in Space settings |
+| "No documents found" | Verify `docs/` folder uploaded  |
+| Out of memory        | Use CPU Basic (free) is fine    |
 
 ## URL Format
 
